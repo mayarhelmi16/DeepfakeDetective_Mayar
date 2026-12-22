@@ -60,7 +60,7 @@ public class FeedbackRewardManager : MonoBehaviour
     [Header("5. GDD Achievement Catalog")]
     public List<Achievement> achievements = new List<Achievement>
     {
-        new Achievement { id = "TOO_EASY", title = "TOO EASY", description = "Started investigating the leaked midnight video." },
+        new Achievement { id = "Start", title = "START DIGGING", description = "Started investigating the leaked midnight video." },
         new Achievement { id = "EAGLE_EYE", title = "EAGLE EYE", description = "Spotted the lip-sync mismatch in the footage." },
         new Achievement { id = "PIXEL_TAIL", title = "PIXEL TAIL", description = "Detected jawline blurring and flickering anomalies." },
         new Achievement { id = "METADATA_SPREE", title = "METADATA SPREE", description = "Cross-checked wiped EXIF data and flight records." },
@@ -137,16 +137,16 @@ public class FeedbackRewardManager : MonoBehaviour
     // For testing purposes, you can use the following key bindings in the Unity Editor:
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F1)) UnlockAchievement("TOO_EASY");
+        if (Input.GetKeyDown(KeyCode.F1)) UnlockAchievement("Start");
         if (Input.GetKeyDown(KeyCode.F2)) UnlockAchievement("WHO'S");
         if (Input.GetKeyDown(KeyCode.F3)) AddCredibility(15, "Clue Verified!");
         if (Input.GetKeyDown(KeyCode.F4)) AddCredibility(-15, "Wrong Tag!");
     }
-    [ContextMenu("Test: Unlock Too Easy")]
+    [ContextMenu("Test: Unlock Start Digging")]
     private void TestAch1()
     {
         ResetAllAchievements();
-        UnlockAchievement("TOO_EASY");
+        UnlockAchievement("Start");
     }
 
     [ContextMenu("Test: Unlock Who's the Hacker Now?")]
