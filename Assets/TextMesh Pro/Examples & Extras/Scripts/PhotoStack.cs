@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using System.Collections;
 
 public class PhotoStack : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDragHandler
 {
@@ -9,6 +10,8 @@ public class PhotoStack : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
     public Sprite tongsWithPhoto;
     public Sprite trayWithPhoto;
     public DeveloperBottle bottle;
+    public GameObject message;
+    public float messageDelay = 5f;
     public Vector2 heldSize = new Vector2(400, 300);
 
     private Vector3 startPosition;
@@ -46,10 +49,23 @@ public class PhotoStack : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
 
         if (RectTransformUtility.RectangleContainsScreenPoint(
                 tray.rectTransform, e.position, e.pressEventCamera))
-            tray.sprite = trayWithPhoto;
+            {
+                tray.sprite = trayWithPhoto;
+                StartCoroutine(ShowMessage());
+            }
 
         tongs.sprite = emptyTongs;
         tongs.rectTransform.sizeDelta = startSize;
         tongs.transform.position = startPosition;
     }
+    
+    private IEnumerator ShowMessage()
+{
+    Debug.Log("Waiting for message...");
+    yield return new WaitForSecondsRealtime(messageDelay); // works even if the game is paused
+    message.SetActive(true);
+    message.transform.SetAsLastSibling();
+    Debug.Log("Message shown: " + message.name + ", visible = " + message.activeInHierarchy);
 }
+}
+
