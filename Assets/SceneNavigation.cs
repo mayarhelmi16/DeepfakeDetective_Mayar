@@ -28,7 +28,19 @@ public class SceneNavigation : MonoBehaviour
 
     public void ToggleMusic(bool isOn)
     {
-        Debug.Log("Music: " + (isOn ? "ON" : "OFF"));
+        PlayerPrefs.SetInt("BGM_On", isOn ? 1 : 0);
+        PlayerPrefs.Save();
+
+        ApplyMusicState(isOn);
+    }
+
+    public static void ApplyMusicState(bool isOn)
+    {
+        GameObject musicObj = GameObject.Find("MusicPlayer");
+        if (musicObj != null && musicObj.TryGetComponent(out AudioSource bgm))
+        {
+            bgm.mute = !isOn;
+        }
     }
 
     public void ToggleSound(bool isOn)

@@ -1,6 +1,7 @@
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -11,8 +12,11 @@ public class DialogueManager : MonoBehaviour
     public Sprite[] mayaExpressions;
 
     [Header("Feedback & Rewards")]
-    public string lastLineAchievementId = "Start"; 
+    public string lastLineAchievementId = "Start";
     private bool _achievementTriggered = false;
+
+    [Header("Scene Transition")]
+    public string nextSceneName = "VideoSamples";
 
     private int currentLine = 0;
 
@@ -51,8 +55,10 @@ public class DialogueManager : MonoBehaviour
         }
         else
         {
-            dialogueText.text = "I should examine the footage...";
-            TriggerLastLineAchievement();
+            if (!string.IsNullOrEmpty(nextSceneName))
+            {
+                SceneManager.LoadScene(nextSceneName);
+            }
         }
     }
 
@@ -70,14 +76,19 @@ public class DialogueManager : MonoBehaviour
                 characterPortrait.sprite = mayaExpressions[expressionIndex];
             }
         }
+    
+   if (currentLine == dialogues.Length - 1)
+        {
+            TriggerLastLineAchievement();
+}
     }
+
     private void TriggerLastLineAchievement()
-    {
-        if (_achievementTriggered || string.IsNullOrEmpty(lastLineAchievementId)) return;
-        if (FeedbackRewardManager.Instance == null) return;
+{
+    if (_achievementTriggered || string.IsNullOrEmpty(lastLineAchievementId)) return;
+    if (FeedbackRewardManager.Instance == null) return;
 
-        _achievementTriggered = true;
-        FeedbackRewardManager.Instance.UnlockAchievement(lastLineAchievementId);
+    _achievementTriggered = true;
+    FeedbackRewardManager.Instance.UnlockAchievement(lastLineAchievementId);
     }
-
 }

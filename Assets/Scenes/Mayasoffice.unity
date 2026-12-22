@@ -294,6 +294,7 @@ MonoBehaviour:
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
   lastLineAchievementId: Start
+  nextSceneName: VideoSamples
 --- !u!4 &783583697
 Transform:
   m_ObjectHideFlags: 0
@@ -634,7 +635,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 809, y: 475}
+  m_AnchoredPosition: {x: 1121, y: 635}
   m_SizeDelta: {x: 195, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1236628056
@@ -1246,6 +1247,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
   correctAmount: 15
   wrongAmount: -15
+  toastTitle: CLUE VERIFIED
+  toastMessage: New Evidence Logged
+  toastIsPositive: 1
 --- !u!1 &1661472866
 GameObject:
   m_ObjectHideFlags: 0

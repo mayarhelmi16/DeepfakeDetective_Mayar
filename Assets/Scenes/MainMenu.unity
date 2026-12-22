@@ -1024,7 +1024,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
       insertIndex: -1
       addedObject: {fileID: 884197828}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4028229016287462834, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1223061727}
   m_SourcePrefab: {fileID: 100100000, guid: 6be835a358081dc49a832bb68210304f, type: 3}
 --- !u!1 &486329786
 GameObject:
@@ -1769,6 +1772,11 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &1023662359 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4028229016287462834, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+  m_PrefabInstance: {fileID: 454999593}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1049400919
 GameObject:
   m_ObjectHideFlags: 0
@@ -1916,6 +1924,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1069273937}
   - component: {fileID: 1069273938}
+  - component: {fileID: 1069273939}
   m_Layer: 5
   m_Name: MusicToggle
   m_TagString: Untagged
@@ -1989,20 +1998,21 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 504534567}
-        m_TargetAssemblyTypeName: SceneNavigation, Assembly-CSharp
-        m_MethodName: ToggleMusic
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   m_IsOn: 1
+--- !u!114 &1069273939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1069273936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38067ebcbc2eae74bad3262f962ed2ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SettingsMusicToggle
+  musicObjectName: MusicPlayer
 --- !u!1 &1138069972
 GameObject:
   m_ObjectHideFlags: 0
@@ -2358,6 +2368,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1180583666}
   - component: {fileID: 1180583667}
+  - component: {fileID: 1180583668}
   m_Layer: 5
   m_Name: SoundToggle
   m_TagString: Untagged
@@ -2431,20 +2442,24 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 504534567}
-        m_TargetAssemblyTypeName: SceneNavigation, Assembly-CSharp
-        m_MethodName: ToggleSound
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   m_IsOn: 1
+--- !u!114 &1180583668
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1180583665}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ab58a29d66f4fc47b6acc0b6b4a4792, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SettingsSFXToggle
+  musicObjectName: SFX
+  muteOtherSceneAudioSources: 0
+  toggleClip: {fileID: 8300000, guid: 18cb90c35decdef4b9d0ad1b9768c440, type: 3}
+  toggleVolume: 0.7
 --- !u!1 &1217133217
 GameObject:
   m_ObjectHideFlags: 0
@@ -2525,6 +2540,27 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
   m_PrefabInstance: {fileID: 454999593}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1223061727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1023662359}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faa3810cf187a2b4a9a98bfb1a5d1960, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GlobalButtonSFX
+  clickClip: {fileID: 8300000, guid: 18cb90c35decdef4b9d0ad1b9768c440, type: 3}
+  backClip: {fileID: 8300000, guid: 067ccb30b41e4f64c907429a0b171942, type: 3}
+  hoverClip: {fileID: 8300000, guid: 7d1da360880a7254388d99c15031946d, type: 3}
+  clickVolume: 0.7
+  hoverVolume: 0.35
+  pitchVariation: 0.03
+  minClickInterval: 0.05
+  minHoverInterval: 0.06
+  autoDetectBackButtons: 1
 --- !u!1 &1397189491
 GameObject:
   m_ObjectHideFlags: 0
