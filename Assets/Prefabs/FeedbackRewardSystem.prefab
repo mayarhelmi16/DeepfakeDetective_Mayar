@@ -249,8 +249,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: EAGLE EYE
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
-  m_sharedMaterial: {fileID: -8978390152332651424, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -621,8 +621,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: +10%
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
-  m_sharedMaterial: {fileID: -8978390152332651424, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -860,44 +860,44 @@ MonoBehaviour:
   toastMessageText: {fileID: 7627503686730248618}
   screenFlashVignette: {fileID: 2692860821807902832}
   sfxSource: {fileID: 0}
-  customAchievementClip: {fileID: 0}
-  customPositiveClip: {fileID: 0}
-  customNegativeClip: {fileID: 0}
+  customAchievementClip: {fileID: 8300000, guid: d941cc1a6e5bd994e98f74a1db1b36ca, type: 3}
+  customPositiveClip: {fileID: 8300000, guid: f14e8f65b2b47b541933129a10473c5d, type: 3}
+  customNegativeClip: {fileID: 8300000, guid: 8b7ff7f1749e04145aaf2b65023999c8, type: 3}
   achievements:
-  - id: FIRST_LEAD
-    title: FIRST LEAD
+  - id: TOO_EASY
+    title: TOO EASY
     description: Started investigating the leaked midnight video.
-    icon: {fileID: 5308684384350185864, guid: 2a04c5e93b18deb42ab6034b801dfbc9, type: 3}
+    icon: {fileID: 21300000, guid: bcd7087c1f246b14798a8fda191dc3e4, type: 3}
     unlocked: 0
   - id: EAGLE_EYE
     title: EAGLE EYE
     description: Spotted the lip-sync mismatch in the footage.
     icon: {fileID: 21300000, guid: 5dced94f589448f4f9f66b00ec7a4b4d, type: 3}
     unlocked: 0
-  - id: PIXEL_DETECTIVE
-    title: PIXEL DETECTIVE
+  - id: PIXEL_TAIL
+    title: PIXEL TAIL                                               AIL
     description: Detected jawline blurring and flickering anomalies.
-    icon: {fileID: -4781848307056491487, guid: f83b5085a14b003458db3ff83bbc8333, type: 3}
+    icon: {fileID: 21300000, guid: f83b5085a14b003458db3ff83bbc8333, type: 3}
     unlocked: 0
-  - id: METADATA_SLEUTH
-    title: METADATA SLEUTH
+  - id: METADATA_SPREE
+    title: METADATA SPREE
     description: Cross-checked wiped EXIF data and flight records.
-    icon: {fileID: 5308684384350185864, guid: 2a04c5e93b18deb42ab6034b801dfbc9, type: 3}
+    icon: {fileID: 21300000, guid: 2a04c5e93b18deb42ab6034b801dfbc9, type: 3}
     unlocked: 0
-  - id: AIR_GAPPED
-    title: AIR-GAPPED
+  - id: WHO'S
+    title: WHO'S THE HACKER NOW?
     description: Disconnected Wi-Fi to stop the deepfake hacker trap.
-    icon: {fileID: -8372955975545648993, guid: 607506790be71c44cba37efb346909cf, type: 3}
+    icon: {fileID: 21300000, guid: 607506790be71c44cba37efb346909cf, type: 3}
     unlocked: 0
-  - id: TRUST_NO_CALL
-    title: VOICE OF REASON
+  - id: TRUST_ISSUE
+    title: TRUST ISSUE
     description: Verified the real Chief Editor on the landline.
-    icon: {fileID: 8730800097348430008, guid: 044e112678d4ac649a00acfb8ec0e0dc, type: 3}
+    icon: {fileID: 21300000, guid: 044e112678d4ac649a00acfb8ec0e0dc, type: 3}
     unlocked: 0
-  - id: TRUTH_WINS
-    title: TRUTH ALWAYS WINS
+  - id: POTS
+    title: POTS O' GOLD
     description: Exposed the deepfake and unlocked the True Ending.
-    icon: {fileID: -1060140082219797943, guid: 46276caa12a946944b7c63bfaca21ceb, type: 3}
+    icon: {fileID: 21300000, guid: 46276caa12a946944b7c63bfaca21ceb, type: 3}
     unlocked: 0
 --- !u!223 &3952097043813557926
 Canvas:
@@ -1029,8 +1029,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Spotted the lip-sync mismatch.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
-  m_sharedMaterial: {fileID: 7418738113175786070, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1557,8 +1557,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: CLUE VERIFIED
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
-  m_sharedMaterial: {fileID: -8978390152332651424, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1694,8 +1694,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: ACHIEVEMENT UNLOCKED
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
-  m_sharedMaterial: {fileID: -8978390152332651424, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1920,8 +1920,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Lip-sync mismatch logged.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
-  m_sharedMaterial: {fileID: 7418738113175786070, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2057,8 +2057,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: CREDIBILITY  50%
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
-  m_sharedMaterial: {fileID: -8978390152332651424, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

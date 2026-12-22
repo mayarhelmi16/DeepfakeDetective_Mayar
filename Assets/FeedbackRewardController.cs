@@ -1,3 +1,5 @@
+//Contributed by Melkha 102678
+
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -21,7 +23,7 @@ public class FeedbackRewardManager : MonoBehaviour
         public Sprite icon;
         [HideInInspector] public bool unlocked;
     }
-
+    
     [Header("1. Credibility Meter UI")]
     public Slider credibilitySlider;
     public Image credibilityFillImage;
@@ -47,22 +49,24 @@ public class FeedbackRewardManager : MonoBehaviour
     public TMP_Text toastMessageText;
     public Image screenFlashVignette;
 
-    [Header("4. Audio ")]
+    [Header("4. Audio")]
     public AudioSource sfxSource;
     public AudioClip customAchievementClip;
     public AudioClip customPositiveClip;
     public AudioClip customNegativeClip;
+    [Range(0f, 1f)] public float achievementVolume = 1f;
+    [Range(0f, 1f)] public float credibilityVolume = 0.35f;
 
     [Header("5. GDD Achievement Catalog")]
     public List<Achievement> achievements = new List<Achievement>
     {
-        new Achievement { id = "FIRST_LEAD", title = "FIRST LEAD", description = "Started investigating the leaked midnight video." },
+        new Achievement { id = "TOO_EASY", title = "TOO EASY", description = "Started investigating the leaked midnight video." },
         new Achievement { id = "EAGLE_EYE", title = "EAGLE EYE", description = "Spotted the lip-sync mismatch in the footage." },
-        new Achievement { id = "PIXEL_DETECTIVE", title = "PIXEL DETECTIVE", description = "Detected jawline blurring and flickering anomalies." },
-        new Achievement { id = "METADATA_SLEUTH", title = "METADATA SLEUTH", description = "Cross-checked wiped EXIF data and flight records." },
-        new Achievement { id = "AIR_GAPPED", title = "AIR-GAPPED", description = "Disconnected Wi-Fi to stop the deepfake hacker trap." },
-        new Achievement { id = "TRUST_NO_CALL", title = "VOICE OF REASON", description = "Verified the real Chief Editor on the landline." },
-        new Achievement { id = "TRUTH_WINS", title = "TRUTH ALWAYS WINS", description = "Exposed the deepfake and unlocked the True Ending." }
+        new Achievement { id = "PIXEL_TAIL", title = "PIXEL TAIL", description = "Detected jawline blurring and flickering anomalies." },
+        new Achievement { id = "METADATA_SPREE", title = "METADATA SPREE", description = "Cross-checked wiped EXIF data and flight records." },
+        new Achievement { id = "WHO'S", title = "WHO'S THE HACKER NOW?", description = "Disconnected Wi-Fi to stop the deepfake hacker trap." },
+        new Achievement { id = "TRUST_ISSUE", title = "TRUST ISSUE", description = "Verified the real Chief Editor on the landline." },
+        new Achievement { id = "POTS", title = "POTS' O GOLD", description = "Exposed the deepfake and unlocked the True Ending." }
     };
 
    
@@ -80,10 +84,10 @@ public class FeedbackRewardManager : MonoBehaviour
     private AudioClip _synthAchievement;
     private AudioClip _synthPositive;
     private AudioClip _synthNegative;
-
+    
     private void OnEnable() => SceneManager.sceneLoaded += OnSceneLoaded;
     private void OnDisable() => SceneManager.sceneLoaded -= OnSceneLoaded;
-
+    
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
         if (credibilityContainer == null) return;
@@ -92,7 +96,7 @@ public class FeedbackRewardManager : MonoBehaviour
         bool isMenuScene = scene.name.Contains("Menu") || scene.name.Contains("Information") || scene.name.Contains("Help");
         credibilityContainer.gameObject.SetActive(!isMenuScene);
     }
-
+    
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -130,29 +134,28 @@ public class FeedbackRewardManager : MonoBehaviour
         SetCredibilityInstant(currentCredibility);
     }
 
-    
+    // For testing purposes, you can use the following key bindings in the Unity Editor:
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F1)) UnlockAchievement("EAGLE_EYE");
-        if (Input.GetKeyDown(KeyCode.F2)) UnlockAchievement("AIR_GAPPED");
-        if (Input.GetKeyDown(KeyCode.F3)) AddCredibility(15, "Clue Verified: Lip-Sync Lag");
-        if (Input.GetKeyDown(KeyCode.F4)) AddCredibility(-15, "Wrong Tag: Credibility Lost");
+        if (Input.GetKeyDown(KeyCode.F1)) UnlockAchievement("TOO_EASY");
+        if (Input.GetKeyDown(KeyCode.F2)) UnlockAchievement("WHO'S");
+        if (Input.GetKeyDown(KeyCode.F3)) AddCredibility(15, "Clue Verified!");
+        if (Input.GetKeyDown(KeyCode.F4)) AddCredibility(-15, "Wrong Tag!");
     }
-    [ContextMenu("Test: Unlock Eagle Eye")]
+    [ContextMenu("Test: Unlock Too Easy")]
     private void TestAch1()
     {
         ResetAllAchievements();
-        UnlockAchievement("EAGLE_EYE");
+        UnlockAchievement("TOO_EASY");
     }
 
-    [ContextMenu("Test: Unlock Air-Gapped")]
-    private void TestAch2() => UnlockAchievement("AIR_GAPPED");
-
+    [ContextMenu("Test: Unlock Who's the Hacker Now?")]
+    private void TestAch2() => UnlockAchievement("WHO'S THE HACKER NOW?");
     [ContextMenu("Test: +15 Credibility")]
-    private void TestCredUp() => AddCredibility(15, "Clue Verified: Lip-Sync Lag");
+    private void TestCredUp() => AddCredibility(15, "Clue Verified!");
 
     [ContextMenu("Test: -15 Credibility")]
-    private void TestCredDown() => AddCredibility(-15, "Wrong Tag: Credibility Lost");
+    private void TestCredDown() => AddCredibility(-15, "Wrong Tag!");
 
     [ContextMenu("Test: Reset All Achievements")]
     private void TestReset() => ResetAllAchievements();
@@ -246,7 +249,7 @@ public class FeedbackRewardManager : MonoBehaviour
         Vector2 shownPos = new Vector2(-36f, 110f);   
         Vector2 hiddenPos = new Vector2(460f, 110f);  
 
-        // 1. Slide In 
+        // Slide In 
         float t = 0f;
         float slideInDuration = 0.45f;
         while (t < slideInDuration)
@@ -261,7 +264,7 @@ public class FeedbackRewardManager : MonoBehaviour
         achievementCard.anchoredPosition = shownPos;
         achievementCanvasGroup.alpha = 1f;
 
-        // 2. Gold Shimmer 
+        // Gold Shimmer 
         if (achievementShimmerBar != null)
         {
             float st = 0f;
@@ -277,10 +280,10 @@ public class FeedbackRewardManager : MonoBehaviour
             achievementShimmerBar.anchoredPosition = new Vector2(-350f, 0f);
         }
 
-        // 3. Hold on screen
+        //  Hold on screen
         yield return new WaitForSecondsRealtime(3.2f);
 
-        // 4. Smooth Slide Out
+        // Smooth Slide Out
         t = 0f;
         float slideOutDuration = 0.35f;
         while (t < slideOutDuration)
@@ -416,6 +419,7 @@ public class FeedbackRewardManager : MonoBehaviour
 
     //audio synthesis for achievement chimes 
 
+    
     private void BuildProceduralAudio()
     {
         _synthAchievement = CreateChime(new float[] { 523.25f, 659.25f, 783.99f, 1046.5f }, 0.11f, 0.55f); 
@@ -450,7 +454,19 @@ public class FeedbackRewardManager : MonoBehaviour
 
     private void PlaySfx(AudioClip clip, float volume)
     {
-        if (sfxSource != null && clip != null) sfxSource.PlayOneShot(clip, volume);
+        if (sfxSource == null || clip == null) return;
+
+        if (clip == customAchievementClip || clip == _synthAchievement)
+        {
+            volume *= 0.2f; 
+        }
+        else if (clip == customPositiveClip || clip == customNegativeClip ||
+                 clip == _synthPositive || clip == _synthNegative)
+        {
+            volume *= 0.1f; 
+        }
+
+        sfxSource.PlayOneShot(clip, volume);
     }
 
     private void LoadUnlockedAchievements()
