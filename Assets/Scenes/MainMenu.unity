@@ -835,6 +835,10 @@ PrefabInstance:
       value: 0.026
       objectReference: {fileID: 0}
     - target: {fileID: 461177264175852268, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: currentCredibility
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 461177264175852268, guid: 6be835a358081dc49a832bb68210304f, type: 3}
       propertyPath: customAchievementClip
       value: 
       objectReference: {fileID: 8300000, guid: c286bd1bc8be5f0428d1d36ea8a7ff85, type: 3}

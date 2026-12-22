@@ -30,7 +30,7 @@ public class FeedbackRewardManager : MonoBehaviour
     public TMP_Text credibilityPercentText;
     public RectTransform credibilityContainer;
     public TMP_Text floatingDeltaText;
-    [Range(0, 100)] public int currentCredibility = 50;
+    [Range(0, 100)] public int currentCredibility = 0;
 
     [Header("2.  Achievement Popup UI")]
     public RectTransform achievementCard;
