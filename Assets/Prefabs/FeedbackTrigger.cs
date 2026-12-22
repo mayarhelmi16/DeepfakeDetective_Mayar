@@ -6,7 +6,30 @@ public class FeedbackTrigger : MonoBehaviour
     public int correctAmount = 15;
     public int wrongAmount = -15;
 
-    
+    [Header("Toast Settings")]
+    public string toastTitle = "CLUE VERIFIED";
+    public string toastMessage = "New Evidence Logged";
+    public bool toastIsPositive = true;
+
+    public void ShowToast()
+    {
+        if (FeedbackRewardManager.Instance == null) return;
+        FeedbackRewardManager.Instance.ShowFeedbackToast(toastTitle, toastMessage, toastIsPositive);
+    }
+
+    public void ShowToastMessage(string message)
+    {
+        if (FeedbackRewardManager.Instance == null) return;
+        FeedbackRewardManager.Instance.ShowFeedbackToast(toastTitle, message, toastIsPositive);
+    }
+
+    public void CorrectWithToast()
+    {
+        if (FeedbackRewardManager.Instance == null) return;
+        FeedbackRewardManager.Instance.AddCredibility(correctAmount);
+        FeedbackRewardManager.Instance.ShowFeedbackToast(toastTitle, toastMessage, true);
+    }
+
     public void Unlock(string achievementId)
     {
         if (FeedbackRewardManager.Instance == null)

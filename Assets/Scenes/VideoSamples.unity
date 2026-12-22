@@ -678,6 +678,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!114 &154231501
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1331,6 +1343,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!114 &485310422
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1486,6 +1510,107 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!1001 &545453513
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4028229016287462834, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_Name
+      value: FeedbackRewardSystem
+      objectReference: {fileID: 0}
+    - target: {fileID: 7827968502240477983, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6be835a358081dc49a832bb68210304f, type: 3}
 --- !u!1 &584234821
 GameObject:
   m_ObjectHideFlags: 0
@@ -4036,6 +4161,7 @@ GameObject:
   - component: {fileID: 1726012565}
   - component: {fileID: 1726012567}
   - component: {fileID: 1726012566}
+  - component: {fileID: 1726012568}
   m_Layer: 5
   m_Name: Evidance collected (2)
   m_TagString: Untagged
@@ -4101,6 +4227,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1726012564}
   m_CullTransparentMesh: 1
+--- !u!114 &1726012568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1726012564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
+  correctAmount: 5
+  wrongAmount: -5
+  toastTitle: CLUE VERIFIED
+  toastMessage: New Evidence Logged
+  toastIsPositive: 1
 --- !u!1 &1730836772
 GameObject:
   m_ObjectHideFlags: 0
@@ -4551,6 +4694,30 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: Unlock
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: EAGLE_EYE
           m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &1978441252
@@ -5300,3 +5467,4 @@ SceneRoots:
   - {fileID: 33394838}
   - {fileID: 1400661623}
   - {fileID: 704297907}
+  - {fileID: 545453513}
