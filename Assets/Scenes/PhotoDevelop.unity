@@ -428,7 +428,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 127486057}
   m_CullTransparentMesh: 1
-<<<<<<< HEAD
 --- !u!1 &158245187
 GameObject:
   m_ObjectHideFlags: 0
@@ -536,9 +535,6 @@ RectTransform:
   m_AnchoredPosition: {x: -200.00006, y: 400}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
-=======
-
->>>>>>> 41ae95ec2649f122f4f98a63d0015541f07643a9
 --- !u!1 &166399912
 GameObject:
   m_ObjectHideFlags: 0
@@ -1334,7 +1330,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 524124174}
   m_CullTransparentMesh: 1
-
 --- !u!1 &608980059
 GameObject:
   m_ObjectHideFlags: 0
@@ -1629,6 +1624,7 @@ GameObject:
   - component: {fileID: 920322535}
   - component: {fileID: 920322534}
   - component: {fileID: 920322533}
+  - component: {fileID: 920322536}
   m_Layer: 5
   m_Name: Evidance collected (4)
   m_TagString: Untagged
@@ -1696,6 +1692,23 @@ RectTransform:
   m_AnchoredPosition: {x: 1280, y: 720}
   m_SizeDelta: {x: 1200, y: 1200}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &920322536
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 920322532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
+  correctAmount: 5
+  wrongAmount: -5
+  toastTitle: CLUE VERIFIED
+  toastMessage: New Evidence Logged
+  toastIsPositive: 1
 --- !u!1 &960861650
 GameObject:
   m_ObjectHideFlags: 0
@@ -2306,7 +2319,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 123}
+  m_AnchoredPosition: {x: 0, y: 200}
   m_SizeDelta: {x: 200, y: 45}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1231564663
@@ -2365,7 +2378,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 690729468}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -2776,12 +2789,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 524124175}
-  m_Father: {fileID: 1449979739}
+  m_Father: {fileID: 690729469}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 370.03775, y: 299.32108}
-  m_SizeDelta: {x: 640.0757, y: 523.3578}
+  m_AnchoredPosition: {x: 399.99994, y: 400}
+  m_SizeDelta: {x: 700, y: 500}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1398715732
 MonoBehaviour:
@@ -2950,7 +2963,6 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1449979739}
   - {fileID: 2034194483}
   - {fileID: 690729469}
   - {fileID: 1343657261}
@@ -3066,6 +3078,18 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 920322536}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -3729,12 +3753,12 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 127486058}
-  m_Father: {fileID: 1449979739}
+  m_Father: {fileID: 690729469}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -847.8396, y: 384.24527}
-  m_SizeDelta: {x: 362.72, y: 353.5095}
+  m_AnchoredPosition: {x: -850.0001, y: 400}
+  m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1616691101
 MonoBehaviour:
@@ -4042,6 +4066,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 920322536}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -4394,12 +4430,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1449979739}
+  m_Father: {fileID: 690729469}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -255.42993, y: 361.0493}
-  m_SizeDelta: {x: 289.1403, y: 322.0986}
+  m_AnchoredPosition: {x: -200.00006, y: 400}
+  m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1911570647
 MonoBehaviour:
@@ -4574,6 +4610,30 @@ MonoBehaviour:
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 920322536}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 920322536}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: Unlock
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: PIXEL_TAIL
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1913094184
@@ -5028,12 +5088,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1449979739}
+  m_Father: {fileID: 690729469}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -243.2586, y: 348.29074}
-  m_SizeDelta: {x: 413.4829, y: 425.4185}
+  m_AnchoredPosition: {x: -250.00012, y: 400}
+  m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2030716569
 MonoBehaviour:
@@ -5179,14 +5239,15 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000011444, y: 0}
-  m_SizeDelta: {x: 1029.2, y: 561}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1200, y: 800}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1288128221}
+  - {fileID: 170706367}
   - {fileID: 327604168}
   - {fileID: 1403258945}
   - {fileID: 920322535}
