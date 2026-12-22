@@ -10,6 +10,10 @@ public class DialogueManager : MonoBehaviour
 
     public Sprite[] mayaExpressions;
 
+    [Header("Feedback & Rewards")]
+    public string lastLineAchievementId = "Start"; 
+    private bool _achievementTriggered = false;
+
     private int currentLine = 0;
 
     private string[] names =
@@ -48,6 +52,7 @@ public class DialogueManager : MonoBehaviour
         else
         {
             dialogueText.text = "I should examine the footage...";
+            TriggerLastLineAchievement();
         }
     }
 
@@ -66,4 +71,13 @@ public class DialogueManager : MonoBehaviour
             }
         }
     }
+    private void TriggerLastLineAchievement()
+    {
+        if (_achievementTriggered || string.IsNullOrEmpty(lastLineAchievementId)) return;
+        if (FeedbackRewardManager.Instance == null) return;
+
+        _achievementTriggered = true;
+        FeedbackRewardManager.Instance.UnlockAchievement(lastLineAchievementId);
+    }
+
 }

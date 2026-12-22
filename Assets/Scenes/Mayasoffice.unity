@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: MAIN MENU
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
-  m_sharedMaterial: {fileID: 7418738113175786070, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -293,6 +293,7 @@ MonoBehaviour:
   - {fileID: 2668990875965339177, guid: 7e8b6d70e1b985f44991e8a042d86e6a, type: 3}
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
+  lastLineAchievementId: Start
 --- !u!4 &783583697
 Transform:
   m_ObjectHideFlags: 0
@@ -633,7 +634,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 617, y: 369.56}
+  m_AnchoredPosition: {x: 809, y: 475}
   m_SizeDelta: {x: 195, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1236628056
@@ -876,8 +877,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Another late night. I really need to stop bringing work home.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
-  m_sharedMaterial: {fileID: 7418738113175786070, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1195,6 +1196,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1607254284}
   - component: {fileID: 1607254283}
+  - component: {fileID: 1607254285}
   m_Layer: 0
   m_Name: SceneManager
   m_TagString: Untagged
@@ -1230,6 +1232,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1607254285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1607254282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
+  correctAmount: 15
+  wrongAmount: -15
 --- !u!1 &1661472866
 GameObject:
   m_ObjectHideFlags: 0
@@ -1364,8 +1380,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: CONTINUE >>
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
-  m_sharedMaterial: {fileID: 7418738113175786070, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1509,8 +1525,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: MAYA
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
-  m_sharedMaterial: {fileID: -8978390152332651424, guid: 3561dfa54f175954d8aa123466203ee2, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

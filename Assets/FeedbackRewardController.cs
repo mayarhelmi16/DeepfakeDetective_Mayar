@@ -137,20 +137,17 @@ public class FeedbackRewardManager : MonoBehaviour
     // For testing purposes, you can use the following key bindings in the Unity Editor:
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.F1)) UnlockAchievement("Start");
-        if (Input.GetKeyDown(KeyCode.F2)) UnlockAchievement("WHO'S");
         if (Input.GetKeyDown(KeyCode.F3)) AddCredibility(15, "Clue Verified!");
         if (Input.GetKeyDown(KeyCode.F4)) AddCredibility(-15, "Wrong Tag!");
     }
-    [ContextMenu("Test: Unlock Start Digging")]
+   
     private void TestAch1()
     {
         ResetAllAchievements();
         UnlockAchievement("Start");
     }
 
-    [ContextMenu("Test: Unlock Who's the Hacker Now?")]
-    private void TestAch2() => UnlockAchievement("WHO'S THE HACKER NOW?");
+   
     [ContextMenu("Test: +15 Credibility")]
     private void TestCredUp() => AddCredibility(15, "Clue Verified!");
 
