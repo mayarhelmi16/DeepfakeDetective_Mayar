@@ -2457,7 +2457,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsSFXToggle
   musicObjectName: SFX
-  muteOtherSceneAudioSources: 1
+  muteOtherSceneAudioSources: 0
   toggleClip: {fileID: 8300000, guid: 18cb90c35decdef4b9d0ad1b9768c440, type: 3}
   toggleVolume: 0.7
 --- !u!1 &1217133217
