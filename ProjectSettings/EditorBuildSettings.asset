@@ -17,6 +17,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Mayasoffice.unity
     guid: 56b80f691c2b34942894db22756fcad5
+  - enabled: 1
+    path: Assets/Scenes/VideoSamples.unity
+    guid: 06d815be9939c904b8348c45170d96de
+  - enabled: 1
+    path: Assets/Scenes/PhotoDevelop.unity
+    guid: 51963c37b455c324fb9dc25c215b40b9
+  - enabled: 0
+    path: Assets/Scenes/Forensiclab.unity
+    guid: 2b6e169f13dfadf46a614052204048c2
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
