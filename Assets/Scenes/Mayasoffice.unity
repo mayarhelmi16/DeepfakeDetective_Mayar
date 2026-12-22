@@ -294,6 +294,7 @@ MonoBehaviour:
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
   lastLineAchievementId: Start
+  nextSceneName: VideoSamples
 --- !u!4 &783583697
 Transform:
   m_ObjectHideFlags: 0
