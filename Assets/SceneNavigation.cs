@@ -45,4 +45,9 @@ public class SceneNavigation : MonoBehaviour
     {
         SceneManager.LoadScene("MayasOffice");
     }
+
+    public void GoToHome()
+    {
+        SceneManager.LoadScene("Home");
+    }
 }
