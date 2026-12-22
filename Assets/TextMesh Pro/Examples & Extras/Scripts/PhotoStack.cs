@@ -51,6 +51,7 @@ public class PhotoStack : MonoBehaviour, IBeginDragHandler, IDragHandler, IEndDr
                 tray.rectTransform, e.position, e.pressEventCamera))
             {
                 tray.sprite = trayWithPhoto;
+                StartCoroutine(ShowMessage());
             }
 
         tongs.sprite = emptyTongs;
