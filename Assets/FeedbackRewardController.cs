@@ -61,7 +61,7 @@ public class FeedbackRewardManager : MonoBehaviour
     public List<Achievement> achievements = new List<Achievement>
     {
         new Achievement { id = "Start", title = "START DIGGING", description = "Started investigating the leaked midnight video." },
-        new Achievement { id = "EAGLE_EYE", title = "EAGLE EYE", description = "Spotted the lip-sync mismatch in the footage." },
+        new Achievement { id = "EAGLE_EYE", title = "EAGLE EYE", description = "Spotted a mismatch in the footage." },
         new Achievement { id = "PIXEL_TAIL", title = "PIXEL TAIL", description = "Detected jawline blurring and flickering anomalies." },
         new Achievement { id = "METADATA_SPREE", title = "METADATA SPREE", description = "Cross-checked wiped EXIF data and flight records." },
         new Achievement { id = "WHO'S", title = "WHO'S THE HACKER NOW?", description = "Disconnected Wi-Fi to stop the deepfake hacker trap." },
