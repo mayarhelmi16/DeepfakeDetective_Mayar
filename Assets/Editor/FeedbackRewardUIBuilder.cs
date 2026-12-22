@@ -1,3 +1,5 @@
+
+//Contributed by Melkha 102678
 using TMPro;
 using UnityEditor;
 using UnityEngine;
@@ -39,7 +41,7 @@ public static class FeedbackRewardUIBuilder
         flashImg.raycastTarget = false;
         mgr.screenFlashVignette = flashImg;
 
-        // 3. Credibility Meter (Top-Left)
+        // 3. Credibility Meter 
         GameObject credPanel = CreatePanel("CredibilityPanel", root.transform, noirBg);
         RectTransform credRt = credPanel.GetComponent<RectTransform>();
         credRt.anchorMin = new Vector2(0, 1);
@@ -90,7 +92,7 @@ public static class FeedbackRewardUIBuilder
         deltaText.fontStyle = FontStyles.Bold;
         mgr.floatingDeltaText = deltaText;
 
-        // 4. Achievement Card (Bottom-Right)
+        // 4. Achievement Card
         GameObject achCard = CreatePanel("AchievementCard", root.transform, noirBg);
         RectTransform achRt = achCard.GetComponent<RectTransform>();
         achRt.anchorMin = new Vector2(1, 0);
@@ -139,7 +141,7 @@ public static class FeedbackRewardUIBuilder
         PositionInCard(achDesc.rectTransform, 112, -68, 310, 38);
         mgr.achievementDescText = achDesc;
 
-        // Gold Shimmer Bar
+        // Gold Shimmer Bar for achievement card
         GameObject shimmer = CreatePanel("ShimmerBar", achCard.transform, new Color(1f, 0.9f, 0.6f, 0.25f));
         RectTransform shimmerRt = shimmer.GetComponent<RectTransform>();
         shimmerRt.sizeDelta = new Vector2(45, 180);
@@ -167,7 +169,7 @@ public static class FeedbackRewardUIBuilder
         taRt.pivot = new Vector2(0, 0.5f);
         taRt.sizeDelta = new Vector2(8, 0);
         mgr.toastAccentBar = toastAccent.GetComponent<Image>();
-
+        
         TMP_Text toastTitle = CreateText("ToastTitle", toast.transform, "CLUE VERIFIED", 16, noirGold, TextAlignmentOptions.Left);
         toastTitle.fontStyle = FontStyles.Bold;
         PositionInCard(toastTitle.rectTransform, 22, -12, 420, 22);
@@ -180,7 +182,7 @@ public static class FeedbackRewardUIBuilder
         Selection.activeGameObject = root;
         Debug.Log("Midnight Payoff Feedback & Reward UI built! Press Play and hit F1, F2, F3, or F4 to test.");
     }
-
+    // Helper methods for creating UI elements
     private static GameObject CreatePanel(string name, Transform parent, Color color)
     {
         GameObject go = new GameObject(name, typeof(RectTransform), typeof(Image));
@@ -188,7 +190,7 @@ public static class FeedbackRewardUIBuilder
         go.GetComponent<Image>().color = color;
         return go;
     }
-
+    // Helper method to create TextMeshProUGUI text elements
     private static TMP_Text CreateText(string name, Transform parent, string content, float size, Color color, TextAlignmentOptions align)
     {
         GameObject go = new GameObject(name, typeof(RectTransform), typeof(TextMeshProUGUI));
@@ -201,14 +203,14 @@ public static class FeedbackRewardUIBuilder
         tmp.raycastTarget = false;
         return tmp;
     }
-
+    // Helper method to add an outline effect to a UI element
     private static void AddOutline(GameObject go, Color color, float thickness)
     {
         Outline o = go.AddComponent<Outline>();
         o.effectColor = color;
         o.effectDistance = new Vector2(thickness, -thickness);
     }
-
+    // Helper method to stretch a RectTransform to fill its parent
     private static void Stretch(RectTransform rt)
     {
         rt.anchorMin = Vector2.zero;
@@ -216,7 +218,7 @@ public static class FeedbackRewardUIBuilder
         rt.offsetMin = Vector2.zero;
         rt.offsetMax = Vector2.zero;
     }
-
+    // Helper method to position a RectTransform within a card-like UI element
     private static void PositionInCard(RectTransform rt, float x, float y, float w, float h)
     {
         rt.anchorMin = new Vector2(0, 1);
