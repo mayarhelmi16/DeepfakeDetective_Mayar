@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.UI;
 
-[DefaultExecutionOrder(100)] // Runs after MetadataChecker so listeners aren't wiped
+[DefaultExecutionOrder(100)] 
 public class FolderTabAnimator : MonoBehaviour
 {
     [Serializable]
@@ -39,7 +39,7 @@ public class FolderTabAnimator : MonoBehaviour
     {
         if (tabs == null || tabs.Length == 0) return;
 
-        // Lock HorizontalLayoutGroup positions so lifting the active tab doesn't snap back
+        
         if (tabs[0] != null && tabs[0].tabButton != null && tabs[0].tabButton.transform.parent != null)
         {
             var parent = tabs[0].tabButton.transform.parent as RectTransform;
@@ -71,7 +71,7 @@ public class FolderTabAnimator : MonoBehaviour
             t.tabButton.onClick.AddListener(() => SelectTab(index, playSound: true));
         }
 
-        // Slide in the starting tab silently
+        
         SelectTab(0, playSound: false);
     }
 

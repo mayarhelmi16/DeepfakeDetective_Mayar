@@ -583,6 +583,7 @@ GameObject:
   - component: {fileID: 154231502}
   - component: {fileID: 154231501}
   - component: {fileID: 154231500}
+  - component: {fileID: 154231503}
   m_Layer: 5
   m_Name: Evidence collect
   m_TagString: Untagged
@@ -678,9 +679,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
-      - m_Target: {fileID: 1726012568}
-        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
-        m_MethodName: CorrectWithToast
+      - m_Target: {fileID: 154231503}
+        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
+        m_MethodName: TriggerOnce
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -728,6 +729,33 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 154231498}
   m_CullTransparentMesh: 1
+--- !u!114 &154231503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 154231498}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdae0efa465d6e48b94a8ef1afc2436, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OneTimeAction
+  onFirstTrigger:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &245742934
 GameObject:
   m_ObjectHideFlags: 0
@@ -1248,6 +1276,7 @@ GameObject:
   - component: {fileID: 485310423}
   - component: {fileID: 485310422}
   - component: {fileID: 485310421}
+  - component: {fileID: 485310424}
   m_Layer: 5
   m_Name: Evidence collect
   m_TagString: Untagged
@@ -1343,9 +1372,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
-      - m_Target: {fileID: 1726012568}
-        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
-        m_MethodName: CorrectWithToast
+      - m_Target: {fileID: 485310424}
+        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
+        m_MethodName: TriggerOnce
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1393,6 +1422,33 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 485310419}
   m_CullTransparentMesh: 1
+--- !u!114 &485310424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 485310419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdae0efa465d6e48b94a8ef1afc2436, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OneTimeAction
+  onFirstTrigger:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &532332296
 GameObject:
   m_ObjectHideFlags: 0
@@ -4650,6 +4706,7 @@ GameObject:
   - component: {fileID: 1978441253}
   - component: {fileID: 1978441252}
   - component: {fileID: 1978441251}
+  - component: {fileID: 1978441254}
   m_Layer: 5
   m_Name: Evidence collect
   m_TagString: Untagged
@@ -4745,9 +4802,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
-      - m_Target: {fileID: 1726012568}
-        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
-        m_MethodName: CorrectWithToast
+      - m_Target: {fileID: 1978441254}
+        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
+        m_MethodName: TriggerOnce
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4807,6 +4864,33 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1978441249}
   m_CullTransparentMesh: 1
+--- !u!114 &1978441254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1978441249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6fdae0efa465d6e48b94a8ef1afc2436, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::OneTimeAction
+  onFirstTrigger:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1726012568}
+        m_TargetAssemblyTypeName: FeedbackTrigger, Assembly-CSharp
+        m_MethodName: CorrectWithToast
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1983817834
 GameObject:
   m_ObjectHideFlags: 0
