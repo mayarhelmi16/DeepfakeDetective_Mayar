@@ -860,10 +860,10 @@ MonoBehaviour:
   toastMessageText: {fileID: 7627503686730248618}
   screenFlashVignette: {fileID: 2692860821807902832}
   sfxSource: {fileID: 0}
-  customAchievementClip: {fileID: 8300000, guid: d941cc1a6e5bd994e98f74a1db1b36ca, type: 3}
+  customAchievementClip: {fileID: 8300000, guid: c286bd1bc8be5f0428d1d36ea8a7ff85, type: 3}
   customPositiveClip: {fileID: 8300000, guid: f14e8f65b2b47b541933129a10473c5d, type: 3}
   customNegativeClip: {fileID: 8300000, guid: 8b7ff7f1749e04145aaf2b65023999c8, type: 3}
-  achievementVolume: 1
+  achievementVolume: 0.06
   credibilityVolume: 0.35
   achievements:
   - id: Start
