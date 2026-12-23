@@ -2909,7 +2909,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: FakeBoss
+          m_StringArgument: PhotoDevelop
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &1135266471
@@ -4158,7 +4158,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b4c560f6eb855f44a8c7c10600532a17, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VideoToAct3Transition
-  act3SceneName: Act3Proof
+  act3SceneName: PhotoDevelop
 --- !u!4 &1550876229
 Transform:
   m_ObjectHideFlags: 0
