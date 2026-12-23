@@ -62,4 +62,9 @@ public class SceneNavigation : MonoBehaviour
     {
         SceneManager.LoadScene("Home");
     }
+
+    public void GoToCrimeScene()
+    {
+        SceneManager.LoadScene("CrimeScene");
+    }
 }
