@@ -3,12 +3,12 @@ using UnityEngine;
 public class FeedbackTrigger : MonoBehaviour
 {
     [Header("Default Credibility Amounts")]
-    public int correctAmount = 15;
-    public int wrongAmount = -15;
+    public int correctAmount = 5;
+    public int wrongAmount = -5;
 
     [Header("Toast Settings")]
-    public string toastTitle = "CLUE VERIFIED";
-    public string toastMessage = "New Evidence Logged";
+    public string toastTitle = "VERIFIED";
+    public string toastMessage = "Credibility Increased";
     public bool toastIsPositive = true;
 
     public void ShowToast()

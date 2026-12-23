@@ -450,8 +450,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
   correctAmount: 15
   wrongAmount: -15
-  toastTitle: CLUE VERIFIED
-  toastMessage: New Evidence Logged
+  toastTitle: VERIFIED
+  toastMessage: Credibility Increased
   toastIsPositive: 1
 --- !u!1 &251290762
 GameObject:
