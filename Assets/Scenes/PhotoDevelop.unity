@@ -1685,11 +1685,11 @@ RectTransform:
   - {fileID: 1788191500}
   - {fileID: 78599772}
   - {fileID: 1913094182}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 968000843}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1280, y: 720}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 1200, y: 1200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &920322536
@@ -1852,6 +1852,7 @@ RectTransform:
   - {fileID: 1532637602}
   - {fileID: 1319425699}
   - {fileID: 960861651}
+  - {fileID: 920322535}
   m_Father: {fileID: 1403258945}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2880,6 +2881,7 @@ GameObject:
   - component: {fileID: 1403258945}
   - component: {fileID: 1403258944}
   - component: {fileID: 1403258943}
+  - component: {fileID: 1403258946}
   - component: {fileID: 1403258942}
   m_Layer: 5
   m_Name: Canvas
@@ -2977,6 +2979,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1403258946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403258941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af109b18f8f7cec479ae3de5a4c5ef4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
 --- !u!1 &1416865099
 GameObject:
   m_ObjectHideFlags: 0
@@ -3085,17 +3099,17 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1416865104}
-        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
-        m_MethodName: TriggerOnce
-        m_Mode: 1
+      - m_Target: {fileID: 968000842}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 0
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &1416865102
 MonoBehaviour:
@@ -4721,6 +4735,7 @@ GameObject:
   - component: {fileID: 1913094184}
   - component: {fileID: 1913094183}
   - component: {fileID: 1913094186}
+  - component: {fileID: 1913094187}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -4852,6 +4867,18 @@ MonoBehaviour:
           m_StringArgument: FakeBoss
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1913094184
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4917,6 +4944,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1913094187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1913094181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af109b18f8f7cec479ae3de5a4c5ef4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
 --- !u!1 &1918328555
 GameObject:
   m_ObjectHideFlags: 0
@@ -5493,7 +5532,6 @@ SceneRoots:
   - {fileID: 170706367}
   - {fileID: 327604168}
   - {fileID: 1403258945}
-  - {fileID: 920322535}
   - {fileID: 240603245}
   - {fileID: 2011672871}
   - {fileID: 1758000783}

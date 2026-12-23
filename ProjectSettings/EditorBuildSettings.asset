@@ -26,9 +26,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ForensicLab.unity
     guid: 2b6e169f13dfadf46a614052204048c2
-  - enabled: 0
-    path: Assets/Scenes/Act3Proof.unity
-    guid: c4f8836faf4c21344ad3b540ac851285
   - enabled: 1
     path: Assets/Scenes/FakeBoss.unity
     guid: f4fc9ab6f13d4d54fa56e3b895f80014
