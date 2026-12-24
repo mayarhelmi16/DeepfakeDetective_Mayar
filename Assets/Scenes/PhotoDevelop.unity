@@ -153,8 +153,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 2000, y: 100}
+  m_AnchoredPosition: {x: -0.000030518, y: 0}
+  m_SizeDelta: {x: 953.0293, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &12868446
 MonoBehaviour:
@@ -177,10 +177,10 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "Photo Developing\n\nHow to play: make sure you add the solution \ninto
-    the tray first then you grab the photos to \ndiscover the politician true  personalities"
+    the tray first then you grab the photos to discover the politician true  personalities"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
+  m_sharedMaterial: {fileID: -4686655741077547881, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1685,11 +1685,11 @@ RectTransform:
   - {fileID: 1788191500}
   - {fileID: 78599772}
   - {fileID: 1913094182}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 968000843}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1280, y: 720}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 1200, y: 1200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &920322536
@@ -1852,6 +1852,7 @@ RectTransform:
   - {fileID: 1532637602}
   - {fileID: 1319425699}
   - {fileID: 960861651}
+  - {fileID: 920322535}
   m_Father: {fileID: 1403258945}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2880,6 +2881,7 @@ GameObject:
   - component: {fileID: 1403258945}
   - component: {fileID: 1403258944}
   - component: {fileID: 1403258943}
+  - component: {fileID: 1403258946}
   - component: {fileID: 1403258942}
   m_Layer: 5
   m_Name: Canvas
@@ -2977,6 +2979,18 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1403258946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1403258941}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af109b18f8f7cec479ae3de5a4c5ef4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
 --- !u!1 &1416865099
 GameObject:
   m_ObjectHideFlags: 0
@@ -3085,17 +3099,17 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1416865104}
-        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
-        m_MethodName: TriggerOnce
-        m_Mode: 1
+      - m_Target: {fileID: 968000842}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
-          m_BoolArgument: 0
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &1416865102
 MonoBehaviour:
@@ -3671,7 +3685,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: You receive an evidance!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -3738,7 +3752,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1578725913
@@ -4721,6 +4735,7 @@ GameObject:
   - component: {fileID: 1913094184}
   - component: {fileID: 1913094183}
   - component: {fileID: 1913094186}
+  - component: {fileID: 1913094187}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -4828,6 +4843,18 @@ MonoBehaviour:
           m_StringArgument: PIXEL_TAIL
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1913094186}
+        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
+        m_MethodName: TriggerOnce
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
       - m_Target: {fileID: 1758000782}
         m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
         m_MethodName: LoadScene
@@ -4837,16 +4864,16 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: FakeBoss
+          m_StringArgument: ForensicLab
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 1913094186}
-        m_TargetAssemblyTypeName: OneTimeAction, Assembly-CSharp
-        m_MethodName: TriggerOnce
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: SceneChanger, Assembly-CSharp
+        m_MethodName: 
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_ObjectArgumentAssemblyTypeName: 
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -4917,6 +4944,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1913094187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1913094181}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af109b18f8f7cec479ae3de5a4c5ef4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
 --- !u!1 &1918328555
 GameObject:
   m_ObjectHideFlags: 0
@@ -4976,8 +5015,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Play
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
+  m_sharedMaterial: {fileID: -4686655741077547881, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5493,7 +5532,6 @@ SceneRoots:
   - {fileID: 170706367}
   - {fileID: 327604168}
   - {fileID: 1403258945}
-  - {fileID: 920322535}
   - {fileID: 240603245}
   - {fileID: 2011672871}
   - {fileID: 1758000783}
