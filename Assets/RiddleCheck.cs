@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -10,7 +11,7 @@ public class RiddleCheck : MonoBehaviour
     public TMP_Text feedbackText;
 
     public string correctAnswer = "CAMERA";
-    public string nextSceneName = "EndingScene";
+    public string nextSceneName = "VillainCall";
 
     void Start()
     {
@@ -36,7 +37,9 @@ public class RiddleCheck : MonoBehaviour
             publishButton.interactable = isCorrect;
 
         if (feedbackText != null)
-            feedbackText.text = isCorrect ? "Access granted! Click Publish." : "";
+            feedbackText.text = isCorrect
+                ? "Access granted! Click Publish."
+                : "";
     }
 
     public void OnPublishClicked()
