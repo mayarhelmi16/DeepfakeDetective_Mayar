@@ -63,8 +63,8 @@ public class SceneNavigation : MonoBehaviour
         SceneManager.LoadScene("Home");
     }
 
-    public void GoToCrimeScene()
+    public void GoToMayaOffice()
     {
-        SceneManager.LoadScene("CrimeScene");
+        SceneManager.LoadScene("MayaOffice");
     }
 }
