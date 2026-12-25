@@ -1245,8 +1245,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
-  correctAmount: 15
-  wrongAmount: -15
+  correctAmount: 5
+  wrongAmount: -5
   toastTitle: CLUE VERIFIED
   toastMessage: New Evidence Logged
   toastIsPositive: 1
