@@ -344,6 +344,7 @@ GameObject:
   - component: {fileID: 127486061}
   - component: {fileID: 127486060}
   - component: {fileID: 127486059}
+  - component: {fileID: 127486062}
   m_Layer: 5
   m_Name: Held Photo
   m_TagString: Untagged
@@ -428,6 +429,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 127486057}
   m_CullTransparentMesh: 1
+--- !u!114 &127486062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127486057}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 7eeee6eab8f82d342abdb8e76cccc151, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.85
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &158245187
 GameObject:
   m_ObjectHideFlags: 0
@@ -441,6 +462,7 @@ GameObject:
   - component: {fileID: 158245190}
   - component: {fileID: 158245188}
   - component: {fileID: 158245189}
+  - component: {fileID: 158245193}
   m_Layer: 5
   m_Name: solution
   m_TagString: Untagged
@@ -535,6 +557,26 @@ RectTransform:
   m_AnchoredPosition: {x: -200.00006, y: 450}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &158245193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158245187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: cf8c622e2fd3c32458cee1fe4ab8447a, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.32
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &166399912
 GameObject:
   m_ObjectHideFlags: 0
@@ -1005,6 +1047,7 @@ GameObject:
   - component: {fileID: 442900055}
   - component: {fileID: 442900057}
   - component: {fileID: 442900056}
+  - component: {fileID: 442900060}
   m_Layer: 5
   m_Name: spatula
   m_TagString: Untagged
@@ -1102,6 +1145,26 @@ RectTransform:
   m_AnchoredPosition: {x: -850.0001, y: 450}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &442900060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 442900054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: dd3e5dd3a256795478a70e45840018ed, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.18
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &455686764
 GameObject:
   m_ObjectHideFlags: 0
@@ -1513,6 +1576,7 @@ GameObject:
   - component: {fileID: 857487580}
   - component: {fileID: 857487582}
   - component: {fileID: 857487581}
+  - component: {fileID: 857487585}
   m_Layer: 5
   m_Name: tray
   m_TagString: Untagged
@@ -1613,6 +1677,26 @@ RectTransform:
   m_AnchoredPosition: {x: 450, y: 450}
   m_SizeDelta: {x: 650, y: 455}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &857487585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 857487579}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 6be79111ba1143640847e37d36f4266a, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.39
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &920322532
 GameObject:
   m_ObjectHideFlags: 0
@@ -1722,6 +1806,7 @@ GameObject:
   - component: {fileID: 960861654}
   - component: {fileID: 960861653}
   - component: {fileID: 960861652}
+  - component: {fileID: 960861656}
   m_Layer: 5
   m_Name: pictures
   m_TagString: Untagged
@@ -1818,6 +1903,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 960861650}
   m_CullTransparentMesh: 1
+--- !u!114 &960861656
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 960861650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 7eeee6eab8f82d342abdb8e76cccc151, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.32
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &968000842
 GameObject:
   m_ObjectHideFlags: 0
@@ -2579,6 +2684,7 @@ GameObject:
   - component: {fileID: 1319425695}
   - component: {fileID: 1319425697}
   - component: {fileID: 1319425696}
+  - component: {fileID: 1319425700}
   m_Layer: 5
   m_Name: tray
   m_TagString: Untagged
@@ -2679,6 +2785,26 @@ RectTransform:
   m_AnchoredPosition: {x: 450, y: 450}
   m_SizeDelta: {x: 650, y: 455}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1319425700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1319425694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 6be79111ba1143640847e37d36f4266a, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.39
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1343657260
 GameObject:
   m_ObjectHideFlags: 0
@@ -2770,6 +2896,7 @@ GameObject:
   - component: {fileID: 1398715732}
   - component: {fileID: 1398715735}
   - component: {fileID: 1398715734}
+  - component: {fileID: 1398715736}
   m_Layer: 5
   m_Name: tray
   m_TagString: Untagged
@@ -2870,6 +2997,26 @@ MonoBehaviour:
   tray: {fileID: 1398715731}
   pourImage: {fileID: 524124177}
   frames: []
+--- !u!114 &1398715736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1398715730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 6be79111ba1143640847e37d36f4266a, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.32
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1403258941
 GameObject:
   m_ObjectHideFlags: 0
@@ -3189,6 +3336,7 @@ GameObject:
   - component: {fileID: 1445134418}
   - component: {fileID: 1445134416}
   - component: {fileID: 1445134417}
+  - component: {fileID: 1445134421}
   m_Layer: 5
   m_Name: solution
   m_TagString: Untagged
@@ -3283,6 +3431,26 @@ RectTransform:
   m_AnchoredPosition: {x: -200.00006, y: 450}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1445134421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445134415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: cf8c622e2fd3c32458cee1fe4ab8447a, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.46
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1495411551
 GameObject:
   m_ObjectHideFlags: 0
@@ -3433,6 +3601,7 @@ GameObject:
   - component: {fileID: 1532637598}
   - component: {fileID: 1532637600}
   - component: {fileID: 1532637599}
+  - component: {fileID: 1532637603}
   m_Layer: 5
   m_Name: spatula
   m_TagString: Untagged
@@ -3530,6 +3699,26 @@ RectTransform:
   m_AnchoredPosition: {x: -850.0001, y: 450}
   m_SizeDelta: {x: 400, y: 400}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1532637603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532637597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: edbb7ce00310194408b44bd35f384cc3, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.39
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1552852949
 GameObject:
   m_ObjectHideFlags: 0
@@ -3776,6 +3965,7 @@ GameObject:
   - component: {fileID: 1616691101}
   - component: {fileID: 1616691104}
   - component: {fileID: 1616691103}
+  - component: {fileID: 1616691105}
   m_Layer: 5
   m_Name: spatula
   m_TagString: Untagged
@@ -3873,6 +4063,26 @@ MonoBehaviour:
   message: {fileID: 1343657260}
   messageDelay: 3
   heldSize: {x: 400, y: 300}
+--- !u!114 &1616691105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1616691099}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: dd3e5dd3a256795478a70e45840018ed, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.18
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1652961443
 GameObject:
   m_ObjectHideFlags: 0
@@ -4628,6 +4838,7 @@ GameObject:
   - component: {fileID: 1911570647}
   - component: {fileID: 1911570650}
   - component: {fileID: 1911570649}
+  - component: {fileID: 1911570651}
   m_Layer: 5
   m_Name: solution
   m_TagString: Untagged
@@ -4722,6 +4933,26 @@ MonoBehaviour:
   - {fileID: 5135982080458774780, guid: 3007774fcb6d752469a4da62c8fc02eb, type: 3}
   - {fileID: -1289436846947915372, guid: 340b8872901de214488450f3ca0f2544, type: 3}
   - {fileID: -1301324178861295725, guid: ef145943f2aaaaa4ba0e2777a3a7252b, type: 3}
+--- !u!114 &1911570651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1911570645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: cf8c622e2fd3c32458cee1fe4ab8447a, type: 3}
+  releaseClip: {fileID: 8300000, guid: 30ba499adfe5d1c43a2cbf5b7d1c266a, type: 3}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.32
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1913094181
 GameObject:
   m_ObjectHideFlags: 0
@@ -5082,6 +5313,7 @@ GameObject:
   - component: {fileID: 1972079377}
   - component: {fileID: 1972079376}
   - component: {fileID: 1972079375}
+  - component: {fileID: 1972079379}
   m_Layer: 5
   m_Name: pictures
   m_TagString: Untagged
@@ -5178,6 +5410,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1972079373}
   m_CullTransparentMesh: 1
+--- !u!114 &1972079379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1972079373}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 7eeee6eab8f82d342abdb8e76cccc151, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.25
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &1997356151
 GameObject:
   m_ObjectHideFlags: 0
@@ -5327,6 +5579,7 @@ GameObject:
   - component: {fileID: 2030716569}
   - component: {fileID: 2030716571}
   - component: {fileID: 2030716572}
+  - component: {fileID: 2030716573}
   m_Layer: 5
   m_Name: pictures
   m_TagString: Untagged
@@ -5423,6 +5676,26 @@ MonoBehaviour:
   message: {fileID: 1343657260}
   messageDelay: 3
   heldSize: {x: 400, y: 300}
+--- !u!114 &2030716573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030716567}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 784f30cde768dc944aad9b988b42aa6f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PropSFX
+  clickOrGrabClip: {fileID: 8300000, guid: 7eeee6eab8f82d342abdb8e76cccc151, type: 3}
+  releaseClip: {fileID: 0}
+  playOnEnableClip: {fileID: 0}
+  volume: 0.25
+  randomizePitch: 1
+  minPitch: 0.94
+  maxPitch: 1.06
+  sharedAudioSource: {fileID: 0}
 --- !u!1 &2034194480
 GameObject:
   m_ObjectHideFlags: 0
