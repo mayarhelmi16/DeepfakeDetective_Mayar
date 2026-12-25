@@ -64,9 +64,9 @@ public class FeedbackRewardManager : MonoBehaviour
         new Achievement { id = "EAGLE_EYE", title = "EAGLE EYE", description = "Spotted a mismatch in the footage." },
         new Achievement { id = "PIXEL_TAIL", title = "PIXEL TAIL", description = "Conduct a picture analysis." },
         new Achievement { id = "METADATA_SPREE", title = "METADATA SPREE", description = "Cross-checked wiped EXIF data and flight records." },
-        new Achievement { id = "WHO'S", title = "WHO'S THE HACKER NOW?", description = "Disconnected Wi-Fi to stop the deepfake hacker trap." },
+        new Achievement { id = "WHO'S", title = "WHO'S THE HACKER NOW?", description = "Successfully encrypted correct password." },
         new Achievement { id = "TRUST_ISSUE", title = "TRUST ISSUE", description = "Verified the real Chief Editor on the landline." },
-        new Achievement { id = "POTS", title = "POTS' O GOLD", description = "Exposed the deepfake and unlocked the True Ending." }
+        new Achievement { id = "POTS", title = "POTS' O GOLD", description = "Exposed the deepfake." }
     };
 
    

@@ -256,6 +256,111 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 325784340}
   m_CullTransparentMesh: 1
+--- !u!1001 &736252257
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 461177264175852268, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: achievements.Array.data[4].description
+      value: Succesfully encrypted correct password
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2930689551098186500, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4028229016287462834, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_Name
+      value: FeedbackRewardSystem
+      objectReference: {fileID: 0}
+    - target: {fileID: 7827968502240477983, guid: 6be835a358081dc49a832bb68210304f, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6be835a358081dc49a832bb68210304f, type: 3}
 --- !u!1 &771775249
 GameObject:
   m_ObjectHideFlags: 0
@@ -342,6 +447,7 @@ GameObject:
   - component: {fileID: 850437766}
   - component: {fileID: 850437768}
   - component: {fileID: 850437767}
+  - component: {fileID: 850437769}
   m_Layer: 5
   m_Name: DialoguePanel
   m_TagString: Untagged
@@ -408,6 +514,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 850437765}
   m_CullTransparentMesh: 1
+--- !u!114 &850437769
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850437765}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
+  correctAmount: 5
+  wrongAmount: -5
+  toastTitle: VERIFIED
+  toastMessage: Credibility Increased
+  toastIsPositive: 1
 --- !u!1 &858304443
 GameObject:
   m_ObjectHideFlags: 0
@@ -586,7 +709,8 @@ MonoBehaviour:
   - {fileID: -4572148055045968804, guid: edd5ca64057ebec46beb9ae225f8a0a7, type: 3}
   - {fileID: 6535423707617150664, guid: 0e07d6d0a1e79e24a845d079fb5fcc29, type: 3}
   - {fileID: 6535423707617150664, guid: 0e07d6d0a1e79e24a845d079fb5fcc29, type: 3}
-  lastLineAchievementId: Start
+  feedbackTrigger: {fileID: 1663816531}
+  trustIssueAchievementId: TRUST_ISSUE
 --- !u!4 &968377980
 Transform:
   m_ObjectHideFlags: 0
@@ -1052,8 +1176,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
-  correctAmount: 15
-  wrongAmount: -15
+  correctAmount: 5
+  wrongAmount: -5
   toastTitle: CLUE VERIFIED
   toastMessage: New Evidence Logged
   toastIsPositive: 1
@@ -1163,6 +1287,7 @@ GameObject:
   - component: {fileID: 1663816530}
   - component: {fileID: 1663816529}
   - component: {fileID: 1663816528}
+  - component: {fileID: 1663816531}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1257,6 +1382,23 @@ Canvas:
   m_SortingLayerID: 0
   m_SortingOrder: 0
   m_TargetDisplay: 0
+--- !u!114 &1663816531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1663816526}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0a231e060bc0e4188248977c5004be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FeedbackTrigger
+  correctAmount: 5
+  wrongAmount: -5
+  toastTitle: VERIFIED
+  toastMessage: Credibility Increased
+  toastIsPositive: 1
 --- !u!1 &1754989547
 GameObject:
   m_ObjectHideFlags: 0
@@ -1611,3 +1753,4 @@ SceneRoots:
   - {fileID: 1663816527}
   - {fileID: 1565878553}
   - {fileID: 968377980}
+  - {fileID: 736252257}

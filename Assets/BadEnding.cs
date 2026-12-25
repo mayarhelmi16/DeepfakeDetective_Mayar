@@ -17,6 +17,10 @@ public class BadEndingManager : MonoBehaviour
     public Button newsContinueButton;
     public NewsPopupAnimation newsAnimation;
 
+    [Header("Error Popup")]
+    public GameObject errorPopup;
+    public string previousScene; 
+
     private int currentLine = 0;
     private bool showingNews = false;
 
@@ -48,6 +52,10 @@ public class BadEndingManager : MonoBehaviour
         dialogueText.text = dialogues[currentLine];
     }
 
+    void PopupError(){
+
+    }
+
     public void NextDialogue()
     {
         if (currentLine < 2)
@@ -68,9 +76,10 @@ public class BadEndingManager : MonoBehaviour
                 ShowDialogue();
             }
         }
-        else
+       else
         {
-            SceneManager.LoadScene("MainMenu");
+             errorPopup.SetActive(true);
+             errorPopup.transform.SetAsLastSibling(); 
         }
     }
 
@@ -86,5 +95,14 @@ public class BadEndingManager : MonoBehaviour
         ShowDialogue();
 
         showingNews = false;
+    }
+    public void PressYes()
+    {
+        SceneManager.LoadScene(previousScene);
+    }
+
+    public void PressNo()
+    {
+        SceneManager.LoadScene("MainMenu");
     }
 }

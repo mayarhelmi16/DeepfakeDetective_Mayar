@@ -26,7 +26,6 @@ public Sprite[] mayaExpressions;
 
 [Header("Feedback & Rewards")]
 
-public string lastLineAchievementId = "Start";
 
 private bool _achievementTriggered = false;
 
@@ -100,7 +99,6 @@ public void NextDialogue()
     else
     {
         dialogueText.text = "Enter the correct password to unlock the backup server before the board can bury the story...";
-        TriggerLastLineAchievement();
         _dialogueFinished = true;
     }
 }
@@ -134,22 +132,6 @@ characterPortrait.sprite = mayaExpressions[expressionIndex];
 }
 
 }
-
-}
-
-private void TriggerLastLineAchievement()
-
-{
-
-if (_achievementTriggered || string.IsNullOrEmpty(lastLineAchievementId)) return;
-
-if (FeedbackRewardManager.Instance == null) return;
-
-
-
-_achievementTriggered = true;
-
-FeedbackRewardManager.Instance.UnlockAchievement(lastLineAchievementId);
 
 }
 
