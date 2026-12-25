@@ -558,7 +558,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 45}
+  m_AnchoredPosition: {x: 0, y: 76.149}
   m_SizeDelta: {x: -80, y: 270}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1189541741
@@ -878,8 +878,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Another late night. I really need to stop bringing work home.
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
-  m_sharedMaterial: {fileID: 7418738113175786070, guid: 32ae2ae3512fbc34ba038f0111bf79f6, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
+  m_sharedMaterial: {fileID: -4686655741077547881, guid: 9271ffeacdc99ef4297df2bb71d448e3, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -984,7 +984,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -152, y: 142}
+  m_AnchoredPosition: {x: -137.5, y: 181.15}
   m_SizeDelta: {x: 195, y: 60}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1555329505
@@ -1322,7 +1322,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 275.0578, y: 447.19064}
+  m_AnchoredPosition: {x: 400, y: 672.34}
   m_SizeDelta: {x: 654.1156, y: 922.3813}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1895331883

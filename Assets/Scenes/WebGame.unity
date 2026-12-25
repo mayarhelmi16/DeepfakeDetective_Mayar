@@ -2580,7 +2580,7 @@ MonoBehaviour:
   publishButton: {fileID: 1342806361}
   feedbackText: {fileID: 1385987179}
   correctAnswer: CAMERA
-  nextSceneName: MainMenu
+  nextSceneName: VillainCall
 --- !u!4 &1830230849
 Transform:
   m_ObjectHideFlags: 0

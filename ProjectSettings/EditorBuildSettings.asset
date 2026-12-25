@@ -35,6 +35,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/WebGame.unity
     guid: 4f11d47b8257a044e879558cd072f1c5
+  - enabled: 1
+    path: Assets/Scenes/Villaincall.unity
+    guid: 7e7ad0a1ada5eb94d9f7e22b0c28f6f2
+  - enabled: 1
+    path: Assets/Scenes/GoodEnding.unity
+    guid: dc2ebedaf59b78f4d9f9de3cdcec15e5
+  - enabled: 1
+    path: Assets/Scenes/BadEnding.unity
+    guid: f3e893042e35f814996055ede3a098b1
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
