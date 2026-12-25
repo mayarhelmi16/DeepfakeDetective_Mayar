@@ -267,6 +267,7 @@ GameObject:
   - component: {fileID: 58478683}
   - component: {fileID: 58478684}
   - component: {fileID: 58478685}
+  - component: {fileID: 58478686}
   m_Layer: 5
   m_Name: Slider
   m_TagString: Untagged
@@ -361,6 +362,28 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::RevealVideo
   realVideo: {fileID: 977594018}
   fakeVideo: {fileID: 1993546757}
+--- !u!114 &58478686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 58478682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99819885b8e95c34a901bb86ea9abb07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SliderSFX
+  tickClip: {fileID: 8300000, guid: e76d9ac5b605d364b8d1a95e4b609b9e, type: 3}
+  dragClip: {fileID: 8300000, guid: 18cb90c35decdef4b9d0ad1b9768c440, type: 3}
+  releaseClip: {fileID: 8300000, guid: f14e8f65b2b47b541933129a10473c5d, type: 3}
+  tickVolume: 0.7
+  dragVolume: 0.35
+  releaseVolume: 0.75
+  minPitch: 0.23
+  maxPitch: 0.23
+  minTickInterval: 0.04
+  minValueDelta: 0.01
 --- !u!1 &100661260
 GameObject:
   m_ObjectHideFlags: 0
@@ -1461,6 +1484,7 @@ GameObject:
   - component: {fileID: 532332297}
   - component: {fileID: 532332299}
   - component: {fileID: 532332298}
+  - component: {fileID: 532332300}
   m_Layer: 5
   m_Name: Slider
   m_TagString: Untagged
@@ -1567,6 +1591,28 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &532332300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532332296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99819885b8e95c34a901bb86ea9abb07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SliderSFX
+  tickClip: {fileID: 8300000, guid: e76d9ac5b605d364b8d1a95e4b609b9e, type: 3}
+  dragClip: {fileID: 8300000, guid: 18cb90c35decdef4b9d0ad1b9768c440, type: 3}
+  releaseClip: {fileID: 8300000, guid: e76d9ac5b605d364b8d1a95e4b609b9e, type: 3}
+  tickVolume: 0.7
+  dragVolume: 0.35
+  releaseVolume: 0.75
+  minPitch: 0.23
+  maxPitch: 0.23
+  minTickInterval: 0.04
+  minValueDelta: 0.01
 --- !u!1001 &545453513
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5098,6 +5144,7 @@ GameObject:
   - component: {fileID: 1965719143}
   - component: {fileID: 1965719145}
   - component: {fileID: 1965719144}
+  - component: {fileID: 1965719146}
   m_Layer: 5
   m_Name: Slider
   m_TagString: Untagged
@@ -5204,6 +5251,28 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1965719146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965719142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99819885b8e95c34a901bb86ea9abb07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SliderSFX
+  tickClip: {fileID: 8300000, guid: e76d9ac5b605d364b8d1a95e4b609b9e, type: 3}
+  dragClip: {fileID: 8300000, guid: 18cb90c35decdef4b9d0ad1b9768c440, type: 3}
+  releaseClip: {fileID: 8300000, guid: e76d9ac5b605d364b8d1a95e4b609b9e, type: 3}
+  tickVolume: 0.7
+  dragVolume: 0.35
+  releaseVolume: 0.75
+  minPitch: 0.23
+  maxPitch: 0.23
+  minTickInterval: 0.04
+  minValueDelta: 0.01
 --- !u!1 &1978441249
 GameObject:
   m_ObjectHideFlags: 0
