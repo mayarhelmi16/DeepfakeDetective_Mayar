@@ -1312,7 +1312,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_AnchorMin.x
@@ -1320,7 +1320,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 0.5
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_SizeDelta.x
@@ -1360,11 +1360,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 922
+      value: 900
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 534
+      value: -100
       objectReference: {fileID: 0}
     - target: {fileID: 7331251736133875682, guid: b3dbdcdd85ec5ba4e8df887f51d33f4f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1573,11 +1573,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1617705323195933844, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 388
+      value: 390
       objectReference: {fileID: 0}
     - target: {fileID: 1617705323195933844, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -950
+      value: -918
       objectReference: {fileID: 0}
     - target: {fileID: 1865069096432553092, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: nextStepObject
@@ -1877,7 +1877,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4340699824656815040, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_text
-      value: 'Vance: "I had dinner with YB Ariff in person aroun 21: 45 PM"'
+      value: 'Vance: "I had dinner with YB Ariff in person around 21: 45 PM"'
       objectReference: {fileID: 0}
     - target: {fileID: 4340699824656815040, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_fontAsset
@@ -1961,11 +1961,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4444181466775816223, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 27.106
+      value: 21
       objectReference: {fileID: 0}
     - target: {fileID: 4444181466775816223, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 120
+      value: 75.308
       objectReference: {fileID: 0}
     - target: {fileID: 4444181466775816223, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2521,7 +2521,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7983051280569323210, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -35
+      value: 81.475
       objectReference: {fileID: 0}
     - target: {fileID: 8006869922098779102, guid: a887680c93e64ff47b42ad0e2fef220f, type: 3}
       propertyPath: m_fontAsset
